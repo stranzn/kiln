@@ -1,0 +1,42 @@
+{
+  "json_format_version": [1, 0],
+  "smartctl": {
+    "version": [7, 5],
+    "argv": ["smartctl", "-j", "-a", "/dev/nvme0"],
+    "exit_status": 0
+  },
+  "device": {
+    "name": "/dev/nvme0",
+    "info_name": "/dev/nvme0",
+    "type": "nvme",
+    "protocol": "NVMe"
+  },
+  "model_name": "Micron_2450_MTFDKBA1T0TFK",
+  "serial_number": "SAMPLE000000",
+  "firmware_version": "V5MA012",
+  "smart_status": {
+    "passed": true,
+    "nvme": { "value": 0 }
+  },
+  "temperature": {
+    "op_limit_max": 83,
+    "critical_limit_max": 85,
+    "current": 31
+  },
+  "nvme_smart_health_information_log": {
+    "nsid": -1,
+    "critical_warning": 0,
+    "temperature": 31,
+    "available_spare": 100,
+    "available_spare_threshold": 5,
+    "percentage_used": 1,
+    "data_units_read": 40009391,
+    "data_units_written": 28002036,
+    "power_cycles": 839,
+    "power_on_hours": 7795,
+    "unsafe_shutdowns": 114,
+    "media_errors": 0,
+    "num_err_log_entries": 0
+  },
+  "power_on_time": { "hours": 7795 }
+}

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs>
+    <!-- the dome shape, reused to clip the brick courses -->
+    <path id="dome" d="M232 820 V560 C232 384 360 292 512 292 C664 292 792 384 792 560 V820 Z" />
+    <clipPath id="body"><use href="#dome" /></clipPath>
+    <radialGradient id="glow" cx="0.5" cy="1" r="0.9">
+      <stop offset="0" stop-color="#c4593c" stop-opacity="0.55" />
+      <stop offset="1" stop-color="#0a0b0a" stop-opacity="1" />
+    </radialGradient>
+  </defs>
+
+  <!-- background tile -->
+  <rect x="32" y="32" width="960" height="960" rx="200" fill="#121412" />
+
+  <!-- chimney and cap -->
+  <rect x="456" y="176" width="112" height="160" fill="#7a3a29" />
+  <rect x="432" y="148" width="160" height="44" rx="10" fill="#c4593c" />
+
+  <!-- brick dome -->
+  <use href="#dome" fill="#7a3a29" />
+  <g clip-path="url(#body)" stroke="#5a2a1d" stroke-width="14">
+    <path d="M200 420 H824 M200 520 H824 M200 620 H824 M200 720 H824" />
+    <path d="M420 420 V520 M604 420 V520 M330 520 V620 M512 520 V620 M694 520 V620 M300 620 V720 M724 620 V720 M330 720 V820 M694 720 V820" />
+  </g>
+
+  <!-- firing door with flames -->
+  <path d="M388 820 V648 A124 124 0 0 1 636 648 V820 Z" fill="url(#glow)" />
+  <path d="M512 808 C436 808 424 732 466 688 C474 722 496 728 502 700 C498 656 530 622 548 600 C548 656 604 680 594 744 C588 784 560 808 512 808 Z" fill="#c4593c" />
+  <path d="M512 808 C474 808 466 768 488 742 C494 760 506 760 510 744 C510 722 526 704 536 694 C538 726 562 742 556 772 C552 794 536 808 512 808 Z" fill="#b8964e" />
+
+  <!-- base -->
+  <rect x="188" y="806" width="648" height="48" rx="14" fill="#5f8a68" />
+</svg>

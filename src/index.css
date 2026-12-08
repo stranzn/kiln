@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+/* rubik burned (OFL), bundled so the app works offline */
+@font-face {
+  font-family: "Rubik Burned";
+  src: url("./fonts/rubik-burned-latin.woff2") format("woff2");
+  font-display: swap;
+}
+
+/* black base, matte green for healthy, amber to watch, ember for warmth and act */
+@theme {
+  --color-base: #0a0b0a;
+  --color-surface: #121412;
+  --color-edge: #232823;
+  --color-ink: #d4dad5;
+  --color-muted: #7d877f;
+  --color-moss: #5f8a68;
+  --color-moss-dim: #3c5a43;
+  --color-amber: #b8964e;
+  --color-ember: #c4593c;
+  --color-ember-dim: #7a3a29;
+  --font-display: "Rubik Burned", ui-sans-serif, system-ui, sans-serif;
+}
+
+html,
+body {
+  @apply bg-base text-ink antialiased;
+  font-family: ui-sans-serif, system-ui, sans-serif;
+}

@@ -1,0 +1,14 @@
+# normalize text files to lf in the repo
+* text=auto eol=lf
+
+# never touch line endings or diff these
+*.png binary
+*.jpg binary
+*.ico binary
+*.icns binary
+*.woff2 binary
+*.pdf binary
+*.pptx binary
+*.odp binary
+*.docx binary
+*.odt binary
