@@ -174,8 +174,3 @@ app-icon.svg              source for the app icons
 - **Room temperature is not accounted for.** A hot week can show a degree or two of drift against a cooler baseline.
 - **The simulator's day and night use UTC hours**, so its idle period falls in the evening in most time zones. This does not affect the scores.
 - **No automated tests for the collector thread, tray or frontend.** These were checked by hand.
-
-## More documentation
-
-- `docs/kiln-technical-overview.docx`: architecture, testing, bugs found during development, and the database design with a UML diagram.
-- `docs/kiln-presentation.odp`: project presentation.
